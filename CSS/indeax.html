@@ -2,59 +2,43 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Agência Criativa Web</title>
-
-    <link rel="stylesheet" href="estilos.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- =========================
-         HEADER
-         Cabeçalho do site
-    ========================== -->
-    <header>
-      <!-- nome/logo da agência -->
-      <h1>Agência Criativa Web</h1>
+    <header class="cabecalho">
+      <h1 class="cabecalho__logo">Agência Criativa Web</h1>
 
-      <!-- menu de navegação -->
       <nav>
-        <!-- lista do menu -->
-        <ul class="menu">
-          <li><a href="#home">Home</a></li>
-
-          <li><a href="#sobre">Sobre</a></li>
-
-          <li><a href="#servicos">Serviços</a></li>
-
-          <li><a href="#depoimentos">Depoimentos</a></li>
-
-          <li><a href="#contato">Contato</a></li>
+        <ul class="cabecalho__menu">
+          <li><a class="cabecalho__link" href="#home">Home</a></li>
+          <li><a class="cabecalho__link" href="#sobre">Sobre</a></li>
+          <li><a class="cabecalho__link" href="#servicos">Serviços</a></li>
+          <li>
+            <a class="cabecalho__link" href="#depoimentos">Depoimentos</a>
+          </li>
+          <li><a class="cabecalho__link" href="#contato">Contato</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- =========================
-         HOME
-         Primeira seção do site
-    ========================== -->
     <section id="home" class="home">
-      <!-- bloco do texto -->
-      <div>
-        <h2>Transformamos ideias em experiências digitais</h2>
+      <div class="home__conteudo">
+        <h2 class="home__titulo">
+          Transformamos ideias em experiências digitais
+        </h2>
 
-        <p>
+        <p class="home__texto">
           Somos uma agência especializada em design moderno, desenvolvimento web
           e branding.
         </p>
 
-        <button>Conheça nossos serviços</button>
+        <button class="home__botao">Conheça nossos serviços</button>
       </div>
 
-      <!-- bloco da imagem -->
-      <div>
+      <div class="home__imagem">
         <img
           src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
           alt="Equipe trabalhando"
@@ -62,105 +46,100 @@
       </div>
     </section>
 
-    <!-- =========================
-         SOBRE
-    ========================== -->
     <section id="sobre" class="sobre">
-      <h2>Sobre Nós</h2>
+      <h2 class="sobre__titulo">Sobre Nós</h2>
 
-      <p>
+      <p class="sobre__texto">
         A Agência Criativa Web nasceu com o objetivo de criar soluções digitais
         modernas e impactantes.
       </p>
 
-      <p>Trabalhamos com criatividade, inovação e foco em resultados.</p>
+      <p class="sobre__texto">
+        Trabalhamos com criatividade, inovação e foco em resultados.
+      </p>
     </section>
 
-    <!-- =========================
-         SERVIÇOS
-    ========================== -->
     <section id="servicos" class="servicos">
-      <h2>Nossos Serviços</h2>
+      <h2 class="servicos__titulo">Nossos Serviços</h2>
 
-      <!-- container dos cards -->
-      <div class="grid-servicos">
-        <!-- card 1 -->
-        <article>
-          <h3>Design Gráfico</h3>
+      <div class="servicos__grid">
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Design Gráfico</h3>
 
-          <p>Criação de identidades visuais modernas e profissionais.</p>
+          <p class="servicos__descricao">
+            Criação de identidades visuais modernas e profissionais.
+          </p>
         </article>
 
-        <!-- card 2 -->
-        <article>
-          <h3>Desenvolvimento Web</h3>
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Desenvolvimento Web</h3>
 
-          <p>Desenvolvimento de sites responsivos e personalizados.</p>
+          <p class="servicos__descricao">
+            Desenvolvimento de sites responsivos e personalizados.
+          </p>
         </article>
 
-        <!-- card 3 -->
-        <article>
-          <h3>Branding</h3>
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Branding</h3>
 
-          <p>Estratégias de marca para fortalecer sua presença no mercado.</p>
+          <p class="servicos__descricao">
+            Estratégias de marca para fortalecer sua presença no mercado.
+          </p>
         </article>
       </div>
     </section>
 
-    <!-- =========================
-         DEPOIMENTOS
-    ========================== -->
     <section id="depoimentos" class="depoimentos">
-      <h2>Depoimentos</h2>
+      <h2 class="depoimentos__titulo">Depoimentos</h2>
 
-      <!-- container dos depoimentos -->
-      <div class="depoimentos-flex">
-        <!-- depoimento 1 -->
-        <article>
-          <p>"A Agência Criativa Web transformou nossa presença digital."</p>
+      <div class="depoimentos__lista">
+        <article class="depoimentos__card">
+          <p class="depoimentos__texto">
+            "A Agência Criativa Web transformou nossa presença digital."
+          </p>
 
-          <span>- João Silva</span>
+          <span class="depoimentos__autor">João Silva</span>
         </article>
 
-        <!-- depoimento 2 -->
-        <article>
-          <p>"Excelente trabalho! A equipe é criativa e atenciosa."</p>
+        <article class="depoimentos__card">
+          <p class="depoimentos__texto">
+            "Excelente trabalho! A equipe é criativa e atenciosa."
+          </p>
 
-          <span>- Maria Oliveira</span>
+          <span class="depoimentos__autor">Maria Oliveira</span>
         </article>
       </div>
     </section>
 
-    <!-- =========================
-         CONTATO
-    ========================== -->
     <section id="contato" class="contato">
-      <h2>Contato</h2>
+      <h2 class="contato__titulo">Contato</h2>
 
-      <!-- container principal -->
-      <div class="contato-flex">
-        <!-- informações -->
-        <div>
+      <div class="contato__container">
+        <div class="contato__info">
           <p>Email: contato@agencia.com</p>
-
           <p>Telefone: (31) 99999-9999</p>
-
           <p>Endereço: Belo Horizonte - MG</p>
         </div>
 
-        <!-- formulário -->
-        <form>
-          <!-- nome -->
-          <input type="text" placeholder="Seu nome" />
+        <form class="contato__form">
+          <input
+            class="contato__input"
+            type="text"
+            placeholder="Seu nome"
+          />
 
-          <!-- email -->
-          <input type="email" placeholder="Seu email" />
+          <input
+            class="contato__input"
+            type="email"
+            placeholder="Seu email"
+          />
 
-          <!-- mensagem -->
-          <textarea placeholder="Sua mensagem"></textarea>
+          <textarea
+            class="contato__textarea"
+            placeholder="Sua mensagem"
+          ></textarea>
 
-          <!-- botão -->
-          <button type="submit">Enviar</button>
+          <button class="contato__botao" type="submit">Enviar</button>
         </form>
       </div>
     </section>
