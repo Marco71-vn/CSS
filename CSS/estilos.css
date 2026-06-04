@@ -3,234 +3,187 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
   font-family: Arial, sans-serif;
-  /* Aumenta o espaçamento entre as linhas para melhorar a legibilidade */
   line-height: 1.6;
-  /* Define uma cor para o texto */
   color: #222;
 }
 
-header {
-  /*Agora os filhos dele:
-h1
-nav
-ficam lado a lado.*/
+.cabecalho {
   display: flex;
-  /*Empurra os elementos para os extremos.*/
   justify-content: space-between;
   align-items: center;
-  /*1.5rem → cima/baixo
-  5% → lados*/
   padding: 1.5rem 5%;
   background-color: #111827;
-  color: #fff;
+  color: white;
 }
 
-/*Transforma a seção Home em duas colunas:
-- texto de um lado
-- imagem do outro*/
+.cabecalho__logo {
+  font-size: 1.8rem;
+}
+
+.cabecalho__menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.cabecalho__link {
+  color: white;
+  text-decoration: none;
+}
+
 .home {
   display: flex;
   align-items: center;
-  /* cria espaço entre texto e imagem */
   gap: 3rem;
-  /* espaço interno */
   padding: 5rem 5%;
-  /* altura mínima da tela */
   min-height: 100vh;
   background-color: #f3f4f6;
 }
 
-/* Define a largura da coluna de texto */
-/*Faz:
-- texto
-- imagem
-dividirem o espaço da tela igualmente.  */
-.home div {
+.home__conteudo {
   flex: 1;
 }
 
-/*Deixa o título:
-- grande
-- destacado
-- com espaço abaixo*/
-.home h2 {
-  /* tamanho da fonte */
+.home__imagem {
+  flex: 1;
+}
+
+.home__imagem img {
+  width: 100%;
+  display: block;
+  border-radius: 1rem;
+}
+
+.home__titulo {
   font-size: 3rem;
-  /* spaço abaixo */
   margin-bottom: 1rem;
 }
 
-/*Cria espaço entre:
-- texto
-- botão */
-.home p {
-  /* espaço abaixo */
+.home__texto {
   margin-bottom: 2rem;
 }
 
-.home button {
+.home__botao {
   padding: 1rem 2rem;
-  border: nome;
+  border: none;
   background-color: #2563eb;
   color: white;
   border-radius: 0.5rem;
-  border: none;
   cursor: pointer;
 }
-/* imagem fica responsiva*/
-.home img {
-  /* imagem ocupa o tamanho do container */
-  width: 100%;
-  /* impede deformação */
-  display: block;
-  /* bordas arredondadas */
-  border-radius: 1rem;
-}
 
-/* =========================
-   SERVICOS
-========================= */
-.servicos {
-  /* espaõ interno */
+.sobre {
   padding: 5rem 5%;
-
-  /* cor de fundo */
-  background-color: #f9fafb;
 }
 
-/*Transforma os serviços em uma grade:
-
-[ CARD ] [ CARD ] [ CARD ]
-
-Também cria espaço entre os cards.*/
-/* GRID DOS SERVICOS */
-.servicos div {
-  /*ativar grid*/
-  display: grid;
-  /*3 colunas de tamanho igual*/
-  grid-template-columns: repeat(3, 1fr);
-  /*espaço entre os cards*/
-  gap: 2rem;
-  /*espaço acima */
-  margin-top: 2rem;
-}
-
-/* CARDS */
-.servicos article {
-  padding: 2rem;
-
-  background-color: white;
-
-  border-radius: 1rem;
-
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-/* TITULO DOS CARDS */
-/* Cria espaço entre:
-- titulo do serviço
-- descrição*/
-.servicos h3 {
+.sobre__titulo {
   margin-bottom: 1rem;
 }
 
-/* =========================
-   DEPOIMENTOS
-========================= */
-.depoimentos {
-  /* espaço interno */
-  padding: 5rem 5%;
+.sobre__texto {
+  margin-bottom: 1rem;
 }
 
-/* CONTAINER DOS DEPOIMENTOS */
-.depoimentos div {
-  display: flex;
+.servicos {
+  padding: 5rem 5%;
+  background-color: #f9fafb;
+}
+
+.servicos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
-  /* espaço acima */
   margin-top: 2rem;
 }
 
-/* CARD DO DEPOIMENTO */
-.depoimentos article {
-  /* cada card ocupa espaço */
+.servicos__card {
+  padding: 2rem;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.servicos__titulo {
+  margin-bottom: 1rem;
+}
+
+.servicos__card-titulo {
+  margin-bottom: 1rem;
+}
+
+.servicos__descricao {
+  color: #444;
+}
+
+.depoimentos {
+  padding: 5rem 5%;
+}
+
+.depoimentos__titulo {
+  margin-bottom: 2rem;
+}
+
+.depoimentos__lista {
+  display: flex;
+  gap: 2rem;
+}
+
+.depoimentos__card {
   flex: 1;
   padding: 2rem;
-  /* fundo */
   background-color: #f3f4f6;
   border-radius: 1rem;
 }
 
-/* texto do depoimento */
-.depoimentos p {
+.depoimentos__texto {
   margin-bottom: 1rem;
 }
 
-/* nome do cliente */
-.depoimentos span {
+.depoimentos__autor {
   font-weight: bold;
 }
 
-/* =========================
-   CONTATO
-========================= */
 .contato {
-  /* espaço interno */
   padding: 5rem 5%;
-  /* cor de fundo */
   background-color: #f9fafb;
 }
-.contato div {
+
+.contato__titulo {
+  margin-bottom: 2rem;
+}
+
+.contato__container {
   display: flex;
-  margin-top: 3rem;
-  /* espaço entre os blocos */
   gap: 2rem;
 }
 
-/* INFORMACOES */
-/*Cria espaço entre:
-- email
-- telefone
-- endereço*/
-.contato p {
+.contato__info p {
   margin-bottom: 1rem;
 }
 
-/* FORMULARIO */
-/*Organiza os campos do formulário
-um embaixo do outro
-com espaçamento.*/
-.contato form {
+.contato__form {
   display: flex;
   flex-direction: column;
   flex: 1;
   gap: 1rem;
 }
 
-/* INPUTS */
-/*Deixa os campos:
-- maiores
-- arredondados
-- mais modernos*/
-.contato input,
-.contato textarea {
-  /* largura total do container */
+.contato__input,
+.contato__textarea {
   padding: 1rem;
-  /* borda */
   border-radius: 1rem;
   border: 1px solid #ccc;
-  /* tamanho da fonte */
   font-size: 1rem;
 }
 
-/* AREA DE TEXTO */
-.contato textarea {
-  /* altura mínima */
+.contato__textarea {
   min-height: 150px;
 }
 
-/* BOTAO */
-.contato button {
+.contato__botao {
   padding: 1rem;
   border: none;
   background-color: #2563eb;
@@ -239,76 +192,31 @@ com espaçamento.*/
   cursor: pointer;
 }
 
-/* Conceitos usados aqui
-display:flex
-Alinha:
-informações
-formulário
-lado a lado.
-
-flex-direction: column
-Empilha:
-inputs
-textarea
-botão
-
-gap:
-Cria espaço entre os campos.
-
-flex:1:
-Faz o formulário ocupar espaço disponível.*/
-
-/* =========================
-   RESPONSIVIDADE
-========================= 
-
-“aplique esse CSS
-quando a tela tiver
-768px ou menos”  
-
-Adapta o site para celular.
-O layout muda de:
-- horizontal
-para:
-- vertical
-para caber melhor em telas pequenas.*/
-
 @media (max-width: 768px) {
-  header {
-    /* coloca logo e menu em coluna */
+  .cabecalho {
     flex-direction: column;
     gap: 1rem;
   }
 
-  .menu {
-    /* itens ficam um embaixo do outro */
+  .cabecalho__menu {
     flex-direction: column;
-    /* centraliza os links */
     align-items: center;
   }
 
   .home {
-    /* texto e imagem ficam empilhados */
     flex-direction: column;
-    /* centraliza texto */
     text-align: center;
   }
-  .servicos div {
-    /* muda grid para 1 coluna */
+
+  .servicos__grid {
     grid-template-columns: 1fr;
   }
-  /* DEPOIMENTOS */
-  .depoimentos div {
-    /* cards ficam empilhados */
+
+  .depoimentos__lista {
     flex-direction: column;
   }
-  /* CONTATO */
-  .depoimentos div {
-    /* cards ficam empilhados */
-    flex-direction: column;
-  }
-  .contato div {
-    /* informações e formulário ficam empilhados */
+
+  .contato__container {
     flex-direction: column;
   }
 }
